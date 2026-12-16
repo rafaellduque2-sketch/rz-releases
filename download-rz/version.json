@@ -3,5 +3,5 @@
   "versionCode": 15,
   "apkUrl": "https://github.com/rafaellduque2-sketch/rz-releases/releases/download/download-rz-v1.4.2/Download-RZ.apk",
   "notes": "Correções e novidades desta versão:\n- Apagar torrent em qualquer estado, inclusive pausado (só a tarefa ou tarefa + arquivos)\n- Novos temas: Claro, Escuro puro, Verde, Roxo e Laranja, além do Azul/Ciano\n- Correção da quebra ao instalar um aplicativo pelo Download RZ\n- Aviso de atualização ao abrir, com as correções e download facilitado pelo próprio aplicativo",
-  "sha256": ""
+  "sha256": "c086628bda30c73f935a4f40e64b95ac2cc7120192e9e65b38ccb000e847d50d"
 }
